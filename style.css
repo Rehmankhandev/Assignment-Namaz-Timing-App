@@ -1,0 +1,40 @@
+body{
+    background-color: #a5d88a;
+    font-family: arial,sans-serif;
+}
+.timing_box{
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(0, 0, 1, 1);
+    color: #4a9941;
+}
+
+input{
+    width: 70%;
+    padding: 8px;
+    margin-bottom: 10px;
+    outline-color:#4a9941;
+    border-radius: 7px;
+}
+
+button{
+    padding: 8px 15px;
+    background-color:#f6f2f6;
+    color:#4a9941;
+    border-radius: 7px;
+}
+button:hover{
+    background-color: #4a9941;
+    color: white;
+    outline-color: #f6f2f6;
+}
+
+#result{
+    margin-top: 20px;
+    font-size: 14px;
+    color: #4a9941;
+}
